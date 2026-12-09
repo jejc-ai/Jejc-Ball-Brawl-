@@ -1,0 +1,6 @@
+{
+  "name": "JEJC BALL BRAWLS",
+  "description": "Fast-paced 2D physics ball fighting arena featuring 20 selectable fighters with unique weapons, special abilities, and dynamic power-ups.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
